@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Ephemeral / generated
+.tmp/
+temporary screenshots/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Sensitive (per CLAUDE.md — they should never enter the repo)
+.env
+.env.local
+credentials.json
+token.json
+
+# Logs
+*.log
+npm-debug.log*

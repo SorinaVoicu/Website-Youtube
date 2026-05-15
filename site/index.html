@@ -1,0 +1,1709 @@
+<!DOCTYPE html>
+<html lang="ro" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B142A">
+
+  <title>Todan & Asociații — Counsel since MCMXXX. Practică juridică de aproape un secol.</title>
+  <meta name="description" content="Todan & Asociații continuă o tradiție juridică începută în perioada interbelică. Drept comercial, civil, corporate, penal — pentru companii, instituții și investitori.">
+  <meta property="og:title" content="Todan & Asociații — Counsel since MCMXXX">
+  <meta property="og:description" content="Aproape un secol de practică juridică. Din generație în generație.">
+  <meta property="og:locale" content="ro_RO">
+
+  <link rel="icon" type="image/png" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230B142A'/><text x='50%25' y='62%25' text-anchor='middle' font-family='Georgia,serif' font-size='20' fill='%23A88A4D'>T</text></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Three.js (ESM via importmap) for hero 3D gallery -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+    }
+  }
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper:          '#F4EFE3',
+            'paper-deep':   '#E8DFC9',
+            'paper-shade':  '#DCCFB2',
+            ink:            '#14213D',
+            'ink-deep':     '#0B142A',
+            'ink-soft':     '#1F2E55',
+            gold:           '#A88A4D',
+            'gold-light':   '#C9AC6B',
+            'gold-pale':    '#E5D5A8',
+            oxblood:        '#5C2A2A',
+            graphite:       '#2C2A26',
+            stone:          '#7A7466',
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'Garamond', 'Georgia', 'serif'],
+            body:    ['"Manrope"', 'system-ui', 'sans-serif'],
+          },
+          letterSpacing: {
+            'tight-3': '-0.03em',
+            'tight-2': '-0.02em',
+            'tight-1': '-0.01em',
+            'widest-2': '0.24em',
+            'widest-3': '0.32em',
+            'widest-4': '0.42em',
+          },
+          maxWidth: {
+            '8xl': '1440px',
+            '9xl': '1600px',
+          },
+          boxShadow: {
+            'paper': '0 1px 2px rgba(20,33,61,0.04), 0 12px 32px rgba(20,33,61,0.06)',
+            'paper-lg': '0 2px 4px rgba(20,33,61,0.06), 0 24px 64px rgba(20,33,61,0.10)',
+            'gold-glow': '0 0 0 1px rgba(168, 138, 77, 0.4), 0 8px 32px rgba(168, 138, 77, 0.15)',
+          },
+          transitionTimingFunction: {
+            'spring': 'cubic-bezier(0.34, 1.56, 0.64, 1)',
+            'editorial': 'cubic-bezier(0.16, 1, 0.3, 1)',
+          },
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* ====================================================
+       Editorial Archival — Todan & Asociații
+       ==================================================== */
+
+    :root {
+      --grain-opacity: 0.045;
+    }
+
+    html, body {
+      background: #F4EFE3;
+      color: #14213D;
+      font-family: "Manrope", system-ui, sans-serif;
+      font-feature-settings: "kern" 1, "liga" 1;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    /* Grain noise overlay — applied to body via ::before */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.157  0 0 0 0 0.129  0 0 0 0 0.075  0 0 0 0.5 0'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='0.55'/></svg>");
+      opacity: var(--grain-opacity);
+      mix-blend-mode: multiply;
+    }
+
+    /* Display serif setup */
+    .font-display { font-family: "Cormorant Garamond", Garamond, Georgia, serif; }
+    .font-body    { font-family: "Manrope", system-ui, sans-serif; }
+
+    /* Ultra-tight tracking for huge serifs */
+    .tracking-display { letter-spacing: -0.025em; }
+
+    /* Roman numeral counter font tuning */
+    .roman { font-feature-settings: "smcp" 1, "c2sc" 1; }
+
+    /* Eyebrow — small caps sans, gold */
+    .eyebrow {
+      font-family: "Manrope", sans-serif;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.32em;
+      text-transform: uppercase;
+      color: #A88A4D;
+    }
+
+    /* Editorial rule line */
+    .rule-gold {
+      display: block;
+      width: 56px;
+      height: 1px;
+      background: #A88A4D;
+      border: 0;
+    }
+    .rule-thin {
+      display: block;
+      width: 100%;
+      height: 1px;
+      background: rgba(20, 33, 61, 0.12);
+      border: 0;
+    }
+
+    /* Link arrow */
+    .link-arrow {
+      display: inline-flex; align-items: center; gap: 12px;
+      font-family: "Manrope", sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: #14213D;
+      padding-bottom: 4px;
+      border-bottom: 1px solid #A88A4D;
+      transition: color 300ms cubic-bezier(0.16,1,0.3,1), border-color 300ms cubic-bezier(0.16,1,0.3,1);
+    }
+    .link-arrow:hover { color: #A88A4D; }
+    .link-arrow .arrow {
+      display: inline-block;
+      transition: transform 400ms cubic-bezier(0.16,1,0.3,1);
+    }
+    .link-arrow:hover .arrow { transform: translateX(6px); }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; gap: 14px;
+      padding: 18px 32px;
+      font-family: "Manrope", sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.32em;
+      text-transform: uppercase;
+      border: 1px solid currentColor;
+      transition: background-color 300ms cubic-bezier(0.16,1,0.3,1),
+                  color 300ms cubic-bezier(0.16,1,0.3,1),
+                  border-color 300ms cubic-bezier(0.16,1,0.3,1),
+                  transform 400ms cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn:focus-visible { outline: 2px solid #A88A4D; outline-offset: 4px; }
+
+    .btn-filled-gold {
+      background: #A88A4D;
+      color: #F4EFE3;
+      border-color: #A88A4D;
+    }
+    .btn-filled-gold:hover {
+      background: #C9AC6B;
+      border-color: #C9AC6B;
+    }
+    .btn-ghost-light {
+      background: transparent;
+      color: #F4EFE3;
+      border-color: rgba(244, 239, 227, 0.5);
+    }
+    .btn-ghost-light:hover {
+      background: rgba(244, 239, 227, 0.1);
+      border-color: #F4EFE3;
+    }
+    .btn-ghost-dark {
+      background: transparent;
+      color: #14213D;
+      border-color: #14213D;
+    }
+    .btn-ghost-dark:hover { background: #14213D; color: #F4EFE3; }
+
+    /* Logo brand-mark glyph (fleur-de-lys monogram, simplified) */
+    .glyph {
+      display: inline-block;
+      width: 28px; height: 32px;
+      color: currentColor;
+    }
+
+    /* Hero slide stack */
+    .hero-slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(12px);
+      transition: opacity 900ms cubic-bezier(0.16,1,0.3,1),
+                  transform 900ms cubic-bezier(0.16,1,0.3,1),
+                  visibility 900ms;
+    }
+    .hero-slide.is-active {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    /* Hero counter dot */
+    .dot-rule {
+      width: 32px;
+      height: 1px;
+      background: rgba(244,239,227,0.25);
+      transition: width 400ms cubic-bezier(0.16,1,0.3,1),
+                  background 400ms cubic-bezier(0.16,1,0.3,1);
+      cursor: pointer;
+    }
+    .dot-rule.is-active { width: 64px; background: #C9AC6B; height: 2px; }
+
+    /* Ornament — fleur-de-lys derived divider */
+    .ornament {
+      display: inline-flex; align-items: center; gap: 16px;
+      color: #A88A4D;
+    }
+    .ornament::before, .ornament::after {
+      content: ''; flex: 0 0 56px; height: 1px; background: currentColor;
+    }
+
+    /* Number badge — for editorial sections */
+    .num-badge {
+      font-family: "Cormorant Garamond", serif;
+      font-weight: 400;
+      font-size: clamp(56px, 8vw, 96px);
+      line-height: 1;
+      color: #A88A4D;
+      letter-spacing: -0.04em;
+      font-variant-numeric: oldstyle-nums;
+    }
+
+    /* Practice card hover */
+    .practice-card {
+      transition: transform 500ms cubic-bezier(0.16,1,0.3,1),
+                  background 400ms cubic-bezier(0.16,1,0.3,1),
+                  box-shadow 500ms cubic-bezier(0.16,1,0.3,1);
+    }
+    .practice-card:hover {
+      transform: translateY(-4px);
+      background: #FBF7EC;
+      box-shadow: 0 1px 2px rgba(20,33,61,0.06), 0 24px 56px rgba(20,33,61,0.10);
+    }
+    .practice-card .arrow-circle {
+      transition: background 400ms cubic-bezier(0.16,1,0.3,1),
+                  color 400ms cubic-bezier(0.16,1,0.3,1),
+                  transform 400ms cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .practice-card:hover .arrow-circle {
+      background: #14213D;
+      color: #F4EFE3;
+      transform: rotate(-45deg);
+    }
+
+    /* Timeline dot pulse */
+    .timeline-dot {
+      width: 12px; height: 12px;
+      border-radius: 50%;
+      background: #A88A4D;
+      position: relative;
+    }
+    .timeline-dot::before {
+      content: '';
+      position: absolute; inset: -8px;
+      border: 1px solid rgba(168, 138, 77, 0.4);
+      border-radius: 50%;
+    }
+
+    /* Exp item link */
+    .exp-item:hover .exp-link { color: #A88A4D; border-color: #A88A4D; }
+    .exp-item:hover .num-badge { color: #14213D; }
+    .exp-item .num-badge, .exp-item .exp-link {
+      transition: color 300ms cubic-bezier(0.16,1,0.3,1),
+                  border-color 300ms cubic-bezier(0.16,1,0.3,1);
+    }
+
+    /* Team portrait */
+    .portrait-frame {
+      position: relative;
+      background: linear-gradient(135deg, #DCCFB2 0%, #E8DFC9 100%);
+      overflow: hidden;
+    }
+    .portrait-frame::before {
+      content: '';
+      position: absolute; inset: 16px;
+      border: 1px solid rgba(168, 138, 77, 0.35);
+      pointer-events: none;
+      z-index: 2;
+    }
+    .portrait-frame img {
+      width: 100%; height: 100%; object-fit: cover;
+      mix-blend-mode: multiply;
+      filter: sepia(0.15) contrast(1.05);
+    }
+
+    /* Contact channel hover */
+    .channel-value {
+      transition: color 300ms cubic-bezier(0.16,1,0.3,1),
+                  border-color 300ms cubic-bezier(0.16,1,0.3,1);
+      border-bottom: 1px solid transparent;
+    }
+    .channel-value:hover { color: #C9AC6B; border-color: #A88A4D; }
+
+    /* Header transitions */
+    .site-header {
+      transition: background 400ms cubic-bezier(0.16,1,0.3,1),
+                  border-color 400ms cubic-bezier(0.16,1,0.3,1),
+                  padding 400ms cubic-bezier(0.16,1,0.3,1);
+      /* Default: light text over dark hero */
+      --header-text: #F4EFE3;
+      --header-text-soft: rgba(244, 239, 227, 0.78);
+      --header-sub: rgba(244, 239, 227, 0.55);
+      --header-border: rgba(244, 239, 227, 0.35);
+    }
+    .site-header.is-scrolled {
+      background: rgba(244, 239, 227, 0.94);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom-color: rgba(20, 33, 61, 0.08);
+      /* Inverted: dark text over cream bg */
+      --header-text: #14213D;
+      --header-text-soft: rgba(20, 33, 61, 0.85);
+      --header-sub: #7A7466;
+      --header-border: #14213D;
+    }
+    .site-header .brand-name    { color: var(--header-text); transition: color 400ms; }
+    .site-header .brand-amp     { color: #C9AC6B; }
+    .site-header.is-scrolled .brand-amp { color: #A88A4D; }
+    .site-header .brand-sub     { color: var(--header-sub); transition: color 400ms; }
+    .site-header .brand-glyph   { color: var(--header-text); transition: color 400ms; }
+    .site-header .nav-link      { color: var(--header-text-soft); transition: color 400ms; }
+    .site-header .nav-link:hover{ color: var(--header-text); }
+    .site-header .hamburger-bar { background: var(--header-text); transition: background 400ms; }
+    .site-header .header-cta    {
+      color: var(--header-text);
+      border-color: var(--header-border);
+      transition: background 300ms, color 300ms, border-color 300ms, transform 400ms cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .site-header:not(.is-scrolled) .header-cta:hover { background: #F4EFE3; color: #14213D; border-color: #F4EFE3; }
+    .site-header.is-scrolled        .header-cta:hover { background: #14213D; color: #F4EFE3; border-color: #14213D; }
+
+    /* Nav link hover */
+    .nav-link { position: relative; }
+    .nav-link::after {
+      content: '';
+      position: absolute; left: 0; right: 0; bottom: -4px;
+      height: 1px; background: #A88A4D;
+      transform: scaleX(0); transform-origin: left;
+      transition: transform 400ms cubic-bezier(0.16,1,0.3,1);
+    }
+    .nav-link:hover::after, .nav-link.is-active::after { transform: scaleX(1); }
+
+    /* Mobile menu */
+    .mobile-menu {
+      transform: translateX(100%);
+      transition: transform 500ms cubic-bezier(0.16,1,0.3,1);
+    }
+    .mobile-menu.is-open { transform: translateX(0); }
+
+    /* Page-load reveal */
+    @keyframes editorial-rise {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes editorial-fade {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+    .reveal { animation: editorial-rise 1000ms cubic-bezier(0.16,1,0.3,1) both; }
+    .reveal-fade { animation: editorial-fade 1200ms cubic-bezier(0.16,1,0.3,1) both; }
+
+    /* Stagger helper */
+    .stagger > *:nth-child(1) { animation-delay: 0ms; }
+    .stagger > *:nth-child(2) { animation-delay: 120ms; }
+    .stagger > *:nth-child(3) { animation-delay: 240ms; }
+    .stagger > *:nth-child(4) { animation-delay: 360ms; }
+    .stagger > *:nth-child(5) { animation-delay: 480ms; }
+
+    /* Section grain — extra texture on dark sections */
+    .grain-section { position: relative; }
+    .grain-section::after {
+      content: '';
+      position: absolute; inset: 0;
+      pointer-events: none;
+      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n2'><feTurbulence type='fractalNoise' baseFrequency='0.95' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n2)' opacity='0.4'/></svg>");
+      opacity: 0.08;
+      mix-blend-mode: overlay;
+    }
+
+    /* Tabular nums for counters and years */
+    .tabular { font-variant-numeric: tabular-nums; }
+
+    /* Old-style numerals for editorial year displays */
+    .oldstyle { font-variant-numeric: oldstyle-nums; }
+
+    /* Reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    /* Focus rings */
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid #A88A4D;
+      outline-offset: 3px;
+    }
+
+    /* Custom scrollbar (subtle) */
+    ::-webkit-scrollbar { width: 12px; height: 12px; }
+    ::-webkit-scrollbar-track { background: #ECE5D2; }
+    ::-webkit-scrollbar-thumb { background: #A88A4D; border: 3px solid #ECE5D2; }
+    ::-webkit-scrollbar-thumb:hover { background: #14213D; }
+  </style>
+</head>
+
+<body class="bg-paper text-ink font-body antialiased">
+
+  <!-- ============================================================
+       TOP UTILITY BAR
+       ============================================================ -->
+  <div class="relative z-30 bg-ink-deep text-paper/70 text-[11px] tracking-widest-2 uppercase">
+    <div class="max-w-8xl mx-auto px-6 lg:px-12 h-9 flex items-center justify-between">
+      <div class="hidden md:flex items-center gap-6">
+        <a href="tel:+40722389299" class="hover:text-gold-light transition-colors duration-300">+40 722 389 299</a>
+        <span class="text-paper/30">·</span>
+        <a href="mailto:office@todan-sca.ro" class="hover:text-gold-light transition-colors duration-300">office@todan-sca.ro</a>
+      </div>
+      <div class="flex items-center gap-4 ml-auto">
+        <span class="text-gold-light">RO</span>
+        <span class="text-paper/30">/</span>
+        <span class="hover:text-paper transition-colors duration-300 cursor-pointer">EN</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       HEADER
+       ============================================================ -->
+  <header class="site-header fixed inset-x-0 top-9 z-30 border-b border-transparent">
+    <div class="max-w-8xl mx-auto px-6 lg:px-12 py-5 lg:py-7 flex items-center justify-between gap-8">
+
+      <!-- Brand mark + wordmark -->
+      <a href="#top" class="flex items-center gap-4 group" aria-label="Todan și Asociații — Acasă">
+        <svg class="brand-glyph glyph" viewBox="0 0 28 32" fill="none" aria-hidden="true">
+          <path d="M14 1 L14 31 M14 4 C10 6 8 9 8 12 C8 15 11 16 14 16 C17 16 20 15 20 12 C20 9 18 6 14 4 Z M14 14 L14 24 M8 22 L20 22" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          <circle cx="14" cy="20" r="2.5" fill="currentColor"/>
+        </svg>
+        <div class="leading-none">
+          <div class="brand-name font-display text-[19px] tracking-tight-1">Todan <span class="brand-amp">&amp;</span> Asociații</div>
+          <div class="brand-sub font-body text-[9.5px] tracking-widest-3 uppercase mt-1">Societate civilă de avocați</div>
+        </div>
+      </a>
+
+      <!-- Desktop nav -->
+      <nav class="hidden lg:flex items-center gap-9 text-[12px] tracking-widest-2 uppercase font-medium" aria-label="Meniu principal">
+        <a href="#top" class="nav-link is-active">Acasă</a>
+        <a href="#practice" class="nav-link">Practică</a>
+        <a href="#heritage" class="nav-link">Heritage</a>
+        <a href="#experience" class="nav-link">Experiență</a>
+        <a href="#team" class="nav-link">Echipa</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- CTA + mobile toggle -->
+      <div class="flex items-center gap-4">
+        <a href="#contact" class="header-cta hidden md:inline-flex items-center gap-3 text-[10.5px] tracking-widest-2 uppercase font-medium py-3 px-5 border">
+          Programează o discuție
+          <span>↗</span>
+        </a>
+        <button id="nav-toggle" class="lg:hidden w-10 h-10 flex flex-col items-center justify-center gap-1.5" aria-label="Deschide meniul" aria-expanded="false">
+          <span class="hamburger-bar block w-6 h-px transition-transform duration-300"></span>
+          <span class="hamburger-bar block w-6 h-px transition-opacity duration-300"></span>
+          <span class="hamburger-bar block w-6 h-px transition-transform duration-300"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu overlay -->
+  <div id="mobile-menu" class="mobile-menu fixed inset-0 z-40 bg-paper lg:hidden flex flex-col">
+    <div class="flex items-center justify-between px-6 py-5 border-b border-ink/10">
+      <div class="font-display text-[19px] tracking-tight-1 text-ink">Todan <span class="text-gold">&amp;</span> Asociații</div>
+      <button id="nav-close" class="w-10 h-10 flex items-center justify-center text-2xl text-ink" aria-label="Închide meniul">×</button>
+    </div>
+    <nav class="flex-1 flex flex-col items-start gap-6 px-6 py-12 text-ink font-display text-3xl">
+      <a href="#top" class="hover:text-gold transition-colors">Acasă</a>
+      <a href="#practice" class="hover:text-gold transition-colors">Practică</a>
+      <a href="#heritage" class="hover:text-gold transition-colors">Heritage</a>
+      <a href="#experience" class="hover:text-gold transition-colors">Experiență</a>
+      <a href="#team" class="hover:text-gold transition-colors">Echipa</a>
+      <a href="#contact" class="hover:text-gold transition-colors">Contact</a>
+    </nav>
+    <div class="px-6 py-6 border-t border-ink/10 text-[12px] tracking-widest-2 uppercase text-ink/70">
+      <a href="tel:+40722389299" class="block mb-2">+40 722 389 299</a>
+      <a href="mailto:office@todan-sca.ro">office@todan-sca.ro</a>
+    </div>
+  </div>
+
+  <main id="top" class="relative z-10">
+
+    <!-- ============================================================
+         HERO — full bleed, dark navy, archival
+         ============================================================ -->
+    <section class="grain-section relative bg-ink-deep text-paper overflow-hidden min-h-[100vh] min-h-[100dvh] flex items-end" data-hero>
+
+      <!-- 3D Gallery canvas (vanilla three.js, vezi <script type="module"> de la finalul body-ului) -->
+      <div id="hero-gallery" class="absolute inset-0 z-0 pointer-events-none" aria-hidden="true"></div>
+
+      <!-- Dimming + tone overlays peste galerie pentru lizibilitate text -->
+      <div class="absolute inset-0 z-[5] pointer-events-none">
+        <!-- vertical dim: jos mai întunecat, sus mai aerisit -->
+        <div class="absolute inset-0 bg-gradient-to-t from-ink-deep via-ink-deep/80 to-ink-deep/55"></div>
+        <!-- diagonal warmth -->
+        <div class="absolute inset-0 bg-gradient-to-br from-ink-deep/55 via-transparent to-ink-deep/65"></div>
+        <!-- subtle gold halo top-right -->
+        <div class="absolute -top-32 -right-32 w-[640px] h-[640px] rounded-full" style="background: radial-gradient(circle, rgba(168,138,77,0.20) 0%, transparent 60%);"></div>
+        <!-- subtle oxblood halo bottom-left -->
+        <div class="absolute -bottom-32 -left-32 w-[480px] h-[480px] rounded-full" style="background: radial-gradient(circle, rgba(92,42,42,0.18) 0%, transparent 60%);"></div>
+      </div>
+
+      <!-- Inner editorial spread -->
+      <div class="relative z-10 w-full max-w-8xl mx-auto px-6 lg:px-12 pt-40 pb-24 grid grid-cols-12 gap-6">
+
+        <!-- Side meta column (left) -->
+        <aside class="col-span-12 lg:col-span-2 flex flex-row lg:flex-col gap-6 lg:gap-12 items-start text-[10.5px] tracking-widest-3 uppercase text-paper/60 reveal" style="animation-delay:80ms">
+          <div>
+            <div class="text-gold-light mb-1">Anno</div>
+            <div class="font-display text-paper text-base tracking-widest-2 normal-case">MCMXXX</div>
+          </div>
+          <div>
+            <div class="text-gold-light mb-1">Index</div>
+            <div class="font-display text-paper text-base tracking-widest-2 normal-case tabular" id="hero-counter">I / IV</div>
+          </div>
+          <div class="hidden lg:block mt-auto">
+            <div class="text-gold-light mb-1">Editio</div>
+            <div class="font-display text-paper text-base tracking-widest-2 normal-case">Bucuresci · Romania</div>
+          </div>
+        </aside>
+
+        <!-- Slides -->
+        <div class="col-span-12 lg:col-span-10 relative min-h-[480px] lg:min-h-[560px]">
+
+          <article class="hero-slide is-active">
+            <div class="reveal" style="animation-delay:160ms">
+              <div class="ornament mb-8"><span class="font-display text-base italic text-gold-light">Heritage</span></div>
+              <h1 class="font-display tracking-display text-paper text-[clamp(2.75rem,7vw,8rem)] leading-[0.94] font-light">
+                Aproape un secol<br>
+                <span class="italic font-medium text-gold-light">de practică juridică.</span><br>
+                <span class="text-paper/85">Din generație în generație.</span>
+              </h1>
+              <p class="font-display italic text-paper/75 text-xl lg:text-2xl leading-relaxed max-w-2xl mt-10">
+                Ce a început în perioada interbelică prin avocatul Ion Todan continuă astăzi prin Todan &amp; Asociații — cu aceleași principii, într-un context nou.
+              </p>
+            </div>
+          </article>
+
+          <article class="hero-slide">
+            <div class="ornament mb-8"><span class="font-display text-base italic text-gold-light">Continuitate</span></div>
+            <h1 class="font-display tracking-display text-paper text-[clamp(2.75rem,7vw,8rem)] leading-[0.94] font-light">
+              Nu de ieri.<br>
+              <span class="italic font-medium text-gold-light">Nu de azi.</span><br>
+              <span class="text-paper/85">De aproape un secol.</span>
+            </h1>
+            <p class="font-display italic text-paper/75 text-xl lg:text-2xl leading-relaxed max-w-2xl mt-10">
+              O profesie transmisă între generații. O practică ancorată în valori care nu s-au schimbat.
+            </p>
+          </article>
+
+          <article class="hero-slide">
+            <div class="ornament mb-8"><span class="font-display text-base italic text-gold-light">Valori</span></div>
+            <h1 class="font-display tracking-display text-paper text-[clamp(2.75rem,7vw,8rem)] leading-[0.94] font-light">
+              Aceeași profesie.<br>
+              <span class="italic font-medium text-gold-light">Aceleași valori.</span><br>
+              <span class="text-paper/85">De aproape un secol.</span>
+            </h1>
+            <p class="font-display italic text-paper/75 text-xl lg:text-2xl leading-relaxed max-w-2xl mt-10">
+              Moștenirea unei familii de avocați, transpusă într-o practică juridică contemporană.
+            </p>
+          </article>
+
+          <article class="hero-slide">
+            <div class="ornament mb-8"><span class="font-display text-base italic text-gold-light">Tradiție</span></div>
+            <h1 class="font-display tracking-display text-paper text-[clamp(2.5rem,6vw,7rem)] leading-[1] font-light">
+              O tradiție juridică<br>
+              <span class="italic font-medium text-gold-light">începută în interbelic.</span><br>
+              <span class="text-paper/85">Continuată cu aceeași rigoare.</span>
+            </h1>
+            <p class="font-display italic text-paper/75 text-xl lg:text-2xl leading-relaxed max-w-2xl mt-10">
+              Valorile unei tradiții aproape centenare dau astăzi direcția societății Todan &amp; Asociații.
+            </p>
+          </article>
+
+          <!-- CTAs (shared, not per-slide) -->
+          <div class="absolute bottom-0 left-0 right-0 reveal flex flex-wrap items-center gap-4" style="animation-delay:400ms">
+            <a href="#contact" class="btn btn-filled-gold">Programează o discuție <span>↗</span></a>
+            <a href="#heritage" class="btn btn-ghost-light">Citește povestea</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom bar: dots + scroll hint -->
+      <div class="absolute left-0 right-0 bottom-6 lg:bottom-10 z-20 max-w-8xl mx-auto px-6 lg:px-12 flex items-center justify-between">
+        <div class="flex items-center gap-3" id="hero-dots" role="tablist" aria-label="Slide-uri"></div>
+        <div class="hidden lg:flex items-center gap-3 text-[10.5px] tracking-widest-3 uppercase text-paper/50">
+          <span class="block w-px h-8 bg-paper/30"></span>
+          <span>Scroll</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MANIFESTO — pull-quote intro
+         ============================================================ -->
+    <section class="relative py-24 lg:py-40">
+      <div class="max-w-5xl mx-auto px-6 lg:px-12">
+        <div class="ornament mb-10"><span class="eyebrow normal-case font-display italic">— Despre noi —</span></div>
+
+        <p class="font-display text-3xl lg:text-5xl leading-[1.18] text-ink tracking-tight-1 max-w-4xl">
+          Povestea noastră începe în <em class="italic text-gold">perioada interbelică,</em> odată cu activitatea avocatului <span class="whitespace-nowrap">Ion Todan</span>. În <span class="oldstyle tabular">1998,</span> nepotul său, <span class="whitespace-nowrap">Ionuț Todan</span>, a ales să continue aceeași profesie — nu doar ca moștenire, ci <em class="italic text-gold">ca misiune.</em>
+        </p>
+
+        <hr class="rule-gold mt-12 mb-10">
+
+        <p class="font-display text-xl lg:text-2xl leading-relaxed text-graphite/85 max-w-3xl">
+          Astăzi, Todan &amp; Asociații este expresia contemporană a acestei tradiții: o societate de avocatură construită pe <span class="italic">experiență reală</span>, <span class="italic">devotament</span> și <span class="italic">responsabilitate</span> față de fiecare client.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         DIFFERENTIATORS — editorial numbered grid
+         ============================================================ -->
+    <section class="relative bg-paper-deep py-24 lg:py-40 border-y border-ink/5">
+      <div class="max-w-8xl mx-auto px-6 lg:px-12">
+
+        <header class="grid grid-cols-12 gap-6 mb-20 lg:mb-28">
+          <div class="col-span-12 lg:col-span-3">
+            <span class="eyebrow">— Diferențiatori</span>
+          </div>
+          <div class="col-span-12 lg:col-span-7">
+            <h2 class="font-display text-4xl lg:text-6xl leading-[1.05] tracking-tight-1 text-ink">
+              Patru repere ale unei practici de <em class="italic text-gold">aproape un secol.</em>
+            </h2>
+          </div>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-12 gap-y-16">
+          <article class="border-t border-ink/15 pt-8">
+            <span class="num-badge block mb-6">I</span>
+            <h3 class="font-display text-2xl lg:text-3xl text-ink leading-snug mb-4">Heritage juridic</h3>
+            <p class="font-display text-lg text-graphite/80 leading-relaxed">
+              O profesie transmisă între generații, ancorată în valori care nu s-au schimbat.
+            </p>
+          </article>
+
+          <article class="border-t border-ink/15 pt-8">
+            <span class="num-badge block mb-6">II</span>
+            <h3 class="font-display text-2xl lg:text-3xl text-ink leading-snug mb-4">Expertiză specializată</h3>
+            <p class="font-display text-lg text-graphite/80 leading-relaxed">
+              Energie, gaze, reorganizări corporative, litigii comerciale, asigurări — practicăm dreptul acolo unde deciziile contează.
+            </p>
+          </article>
+
+          <article class="border-t border-ink/15 pt-8">
+            <span class="num-badge block mb-6">III</span>
+            <h3 class="font-display text-2xl lg:text-3xl text-ink leading-snug mb-4">Abordare strategică</h3>
+            <p class="font-display text-lg text-graphite/80 leading-relaxed">
+              Anticipăm. Valoarea pe care o aducem stă și în ce prevenim, nu doar în ce rezolvăm.
+            </p>
+          </article>
+
+          <article class="border-t border-ink/15 pt-8">
+            <span class="num-badge block mb-6">IV</span>
+            <h3 class="font-display text-2xl lg:text-3xl text-ink leading-snug mb-4">Discreție absolută</h3>
+            <p class="font-display text-lg text-graphite/80 leading-relaxed">
+              Confidențialitatea nu este o promisiune — este o practică de la care nu ne abatem.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PRACTICE AREAS — editorial cards
+         ============================================================ -->
+    <section id="practice" class="relative py-24 lg:py-40">
+      <div class="max-w-8xl mx-auto px-6 lg:px-12">
+
+        <header class="grid grid-cols-12 gap-6 mb-16 lg:mb-24">
+          <div class="col-span-12 lg:col-span-5">
+            <span class="eyebrow">— Arii de practică</span>
+            <h2 class="font-display text-4xl lg:text-6xl leading-[1.05] tracking-tight-1 text-ink mt-6">
+              Practicăm dreptul <em class="italic text-gold">acolo unde deciziile contează.</em>
+            </h2>
+          </div>
+          <div class="col-span-12 lg:col-span-5 lg:col-start-8 self-end">
+            <p class="font-display text-xl text-graphite/85 leading-relaxed">
+              Fiecare proiect beneficiază de o abordare strategică, formată în ani de experiență directă în sectoare cu miză ridicată.
+            </p>
+          </div>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-ink/10">
+
+          <a href="#" class="practice-card group relative bg-paper p-10 lg:p-14 flex flex-col gap-8 min-h-[360px]">
+            <div class="flex items-start justify-between gap-6">
+              <div>
+                <span class="eyebrow text-stone">— Practica I</span>
+                <h3 class="font-display text-3xl lg:text-4xl text-ink mt-4 leading-tight">Drept Civil</h3>
+              </div>
+              <span class="arrow-circle w-12 h-12 rounded-full border border-ink/30 flex items-center justify-center text-ink shrink-0">↗</span>
+            </div>
+            <p class="font-display text-lg text-graphite/85 leading-relaxed mt-auto">
+              Claritate juridică în situații care contează — contracte, proprietate, succesiuni, litigii civile și recuperare de creanțe.
+            </p>
+            <div class="flex flex-wrap gap-x-5 gap-y-2 text-[10.5px] tracking-widest-2 uppercase text-stone">
+              <span>Contracte</span><span>·</span><span>Imobiliar</span><span>·</span><span>Succesiuni</span><span>·</span><span>Litigii</span>
+            </div>
+          </a>
+
+          <a href="#" class="practice-card group relative bg-paper p-10 lg:p-14 flex flex-col gap-8 min-h-[360px]">
+            <div class="flex items-start justify-between gap-6">
+              <div>
+                <span class="eyebrow text-stone">— Practica II</span>
+                <h3 class="font-display text-3xl lg:text-4xl text-ink mt-4 leading-tight">Drept Comercial</h3>
+              </div>
+              <span class="arrow-circle w-12 h-12 rounded-full border border-ink/30 flex items-center justify-center text-ink shrink-0">↗</span>
+            </div>
+            <p class="font-display text-lg text-graphite/85 leading-relaxed mt-auto">
+              Strategie juridică pentru decizii de anvergură — asistență pentru companii, investitori și structuri corporative.
+            </p>
+            <div class="flex flex-wrap gap-x-5 gap-y-2 text-[10.5px] tracking-widest-2 uppercase text-stone">
+              <span>Contracte</span><span>·</span><span>Energie</span><span>·</span><span>Achiziții publice</span><span>·</span><span>Asigurări</span>
+            </div>
+          </a>
+
+          <a href="#" class="practice-card group relative bg-paper p-10 lg:p-14 flex flex-col gap-8 min-h-[360px]">
+            <div class="flex items-start justify-between gap-6">
+              <div>
+                <span class="eyebrow text-stone">— Practica III</span>
+                <h3 class="font-display text-3xl lg:text-4xl text-ink mt-4 leading-tight">Drept Corporate</h3>
+              </div>
+              <span class="arrow-circle w-12 h-12 rounded-full border border-ink/30 flex items-center justify-center text-ink shrink-0">↗</span>
+            </div>
+            <p class="font-display text-lg text-graphite/85 leading-relaxed mt-auto">
+              Reorganizări, restructurări, fuziuni și divizări — structurare juridică pentru proiecte de complexitate ridicată.
+            </p>
+            <div class="flex flex-wrap gap-x-5 gap-y-2 text-[10.5px] tracking-widest-2 uppercase text-stone">
+              <span>Reorganizări</span><span>·</span><span>Fuziuni</span><span>·</span><span>Guvernanță</span>
+            </div>
+          </a>
+
+          <a href="#" class="practice-card group relative bg-paper p-10 lg:p-14 flex flex-col gap-8 min-h-[360px]">
+            <div class="flex items-start justify-between gap-6">
+              <div>
+                <span class="eyebrow text-stone">— Practica IV</span>
+                <h3 class="font-display text-3xl lg:text-4xl text-ink mt-4 leading-tight">Drept Penal</h3>
+              </div>
+              <span class="arrow-circle w-12 h-12 rounded-full border border-ink/30 flex items-center justify-center text-ink shrink-0">↗</span>
+            </div>
+            <p class="font-display text-lg text-graphite/85 leading-relaxed mt-auto">
+              Apărare fermă, construită pe experiență — reprezentare în cercetare penală, instanță și căi de atac.
+            </p>
+            <div class="flex flex-wrap gap-x-5 gap-y-2 text-[10.5px] tracking-widest-2 uppercase text-stone">
+              <span>Anchetă</span><span>·</span><span>Instanță</span><span>·</span><span>Căi de atac</span>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         HERITAGE SPREAD — massive year + portrait + storytelling
+         ============================================================ -->
+    <section id="heritage" class="grain-section relative bg-ink-deep text-paper py-24 lg:py-40 overflow-hidden">
+
+      <div class="absolute -top-40 -left-40 w-[600px] h-[600px] rounded-full opacity-30" style="background: radial-gradient(circle, rgba(168,138,77,0.25) 0%, transparent 60%);"></div>
+
+      <div class="relative max-w-8xl mx-auto px-6 lg:px-12">
+
+        <div class="grid grid-cols-12 gap-y-12 lg:gap-x-12">
+
+          <!-- Left: massive year + text -->
+          <div class="col-span-12 lg:col-span-7 relative">
+            <span class="eyebrow text-gold-light">— Since MCMXXX</span>
+
+            <div class="relative mt-8">
+              <div class="font-display oldstyle text-[clamp(7rem,18vw,18rem)] leading-[0.85] text-gold tracking-tight-3 select-none" aria-hidden="true">1930</div>
+              <h2 class="font-display absolute left-0 -bottom-2 lg:bottom-6 text-3xl lg:text-5xl tracking-tight-1 text-paper italic leading-tight max-w-md">
+                Povestea noastră nu începe cu noi.
+              </h2>
+            </div>
+
+            <div class="mt-16 lg:mt-24 max-w-2xl space-y-8">
+              <p class="font-display text-xl lg:text-2xl leading-relaxed text-paper/85">
+                Înainte să existe Todan &amp; Asociații, a existat un avocat, cu o pasiune și o convingere. Și tocmai asta ne <em class="italic text-gold-light">definește.</em>
+              </p>
+              <p class="font-display text-lg leading-relaxed text-paper/70">
+                Ce a început în perioada interbelică prin avocatul Ion Todan continuă astăzi prin Todan &amp; Asociații — cu aceleași principii, într-un context nou.
+              </p>
+              <div>
+                <a href="#" class="link-arrow text-paper">Descoperă heritage-ul <span class="arrow">→</span></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: portrait placeholder -->
+          <aside class="col-span-12 lg:col-span-5 lg:pl-8">
+            <figure class="portrait-frame aspect-[4/5] w-full max-w-md mx-auto lg:ml-auto">
+              <img src="https://placehold.co/800x1000/E8DFC9/14213D?text=Ion+Todan" alt="Ion Todan, fondator (placeholder arhivă)">
+              <figcaption class="absolute bottom-6 left-6 right-6 z-10 text-[10.5px] tracking-widest-3 uppercase text-paper/90 flex items-center justify-between">
+                <span>Ion Todan</span>
+                <span class="text-gold-light">c. 1932</span>
+              </figcaption>
+            </figure>
+          </aside>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TIMELINE — horizontal year markers
+         ============================================================ -->
+    <section class="relative bg-paper-deep py-24 lg:py-32 border-y border-ink/5">
+      <div class="max-w-8xl mx-auto px-6 lg:px-12">
+
+        <header class="text-center mb-16 lg:mb-20">
+          <div class="ornament mx-auto inline-flex"><span class="eyebrow normal-case font-display italic">— Repere definitorii —</span></div>
+          <h2 class="font-display text-3xl lg:text-5xl tracking-tight-1 text-ink mt-6 max-w-2xl mx-auto leading-tight">
+            Un secol de continuitate, marcat de <em class="italic text-gold">patru momente</em>.
+          </h2>
+        </header>
+
+        <div class="relative">
+          <!-- horizontal rule -->
+          <div class="hidden md:block absolute left-0 right-0 top-7 h-px bg-gold/30" aria-hidden="true"></div>
+
+          <ol class="grid grid-cols-1 md:grid-cols-4 gap-y-12 md:gap-x-6">
+            <li class="text-center md:text-left">
+              <div class="md:flex md:justify-start">
+                <div class="timeline-dot mx-auto md:mx-0 mb-6 md:mb-0"></div>
+              </div>
+              <div class="md:mt-8">
+                <div class="font-display oldstyle text-5xl lg:text-6xl text-ink tracking-tight-2 mb-3">1930</div>
+                <h3 class="eyebrow text-stone mb-3">Începutul</h3>
+                <p class="font-display text-base text-graphite/80 leading-relaxed max-w-xs mx-auto md:mx-0">
+                  Ion Todan devine avocat în Baroul Ilfov și fondează cabinetul ce-i poartă numele.
+                </p>
+              </div>
+            </li>
+
+            <li class="text-center md:text-left">
+              <div class="md:flex md:justify-start">
+                <div class="timeline-dot mx-auto md:mx-0 mb-6 md:mb-0"></div>
+              </div>
+              <div class="md:mt-8">
+                <div class="font-display oldstyle text-5xl lg:text-6xl text-ink tracking-tight-2 mb-3">1948</div>
+                <h3 class="eyebrow text-stone mb-3">Întreruperea</h3>
+                <p class="font-display text-base text-graphite/80 leading-relaxed max-w-xs mx-auto md:mx-0">
+                  Naționalizarea desființează profesiile liberale. O epocă se închide. Valorile rămân.
+                </p>
+              </div>
+            </li>
+
+            <li class="text-center md:text-left">
+              <div class="md:flex md:justify-start">
+                <div class="timeline-dot mx-auto md:mx-0 mb-6 md:mb-0"></div>
+              </div>
+              <div class="md:mt-8">
+                <div class="font-display oldstyle text-5xl lg:text-6xl text-ink tracking-tight-2 mb-3">1998</div>
+                <h3 class="eyebrow text-stone mb-3">Renașterea</h3>
+                <p class="font-display text-base text-graphite/80 leading-relaxed max-w-xs mx-auto md:mx-0">
+                  La 50 de ani distanță, nepotul fondatorului reînființează cabinetul în Baroul București.
+                </p>
+              </div>
+            </li>
+
+            <li class="text-center md:text-left">
+              <div class="md:flex md:justify-start">
+                <div class="timeline-dot mx-auto md:mx-0 mb-6 md:mb-0" style="background:#14213D"></div>
+              </div>
+              <div class="md:mt-8">
+                <div class="font-display oldstyle text-5xl lg:text-6xl text-ink tracking-tight-2 mb-3">Astăzi</div>
+                <h3 class="eyebrow text-stone mb-3">Todan &amp; Asociații</h3>
+                <p class="font-display text-base text-graphite/80 leading-relaxed max-w-xs mx-auto md:mx-0">
+                  Echipă de avocați seniori, clienți din România și Europa, expertiză consolidată.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EXPERIENCE — editorial numbered list
+         ============================================================ -->
+    <section id="experience" class="relative py-24 lg:py-40">
+      <div class="max-w-8xl mx-auto px-6 lg:px-12">
+
+        <header class="grid grid-cols-12 gap-6 mb-16 lg:mb-20">
+          <div class="col-span-12 lg:col-span-6">
+            <span class="eyebrow">— Experiență</span>
+            <h2 class="font-display text-4xl lg:text-6xl leading-[1.05] tracking-tight-1 text-ink mt-6">
+              Colaborările noastre vorbesc despre <em class="italic text-gold">rezultate,</em> nu despre promisiuni.
+            </h2>
+          </div>
+          <div class="col-span-12 lg:col-span-5 lg:col-start-8 self-end">
+            <p class="font-display text-xl text-graphite/85 leading-relaxed">
+              Am fost aleși de companii și instituții care aveau nevoie de mai mult decât sfaturi juridice — aveau nevoie de un <span class="italic">partener de încredere.</span>
+            </p>
+          </div>
+        </header>
+
+        <ol class="border-t border-ink/15">
+
+          <li class="exp-item border-b border-ink/15 py-10 lg:py-14 grid grid-cols-12 gap-6 items-baseline group">
+            <div class="col-span-2 lg:col-span-1">
+              <span class="num-badge oldstyle">01</span>
+            </div>
+            <div class="col-span-10 lg:col-span-8">
+              <span class="eyebrow text-stone">— Drept Comercial · Contract financiar major</span>
+              <h3 class="font-display text-2xl lg:text-4xl text-ink mt-3 mb-4 leading-tight">Litigiu comercial complex</h3>
+              <p class="font-display text-lg text-graphite/85 leading-relaxed max-w-2xl">
+                Reprezentarea unui client într-un litigiu privind executarea unui contract cu impact financiar semnificativ. Soluționare favorabilă prin strategie procedurală și argumentație juridică solidă.
+              </p>
+            </div>
+            <div class="col-span-12 lg:col-span-3 lg:text-right">
+              <a href="#" class="link-arrow exp-link inline-flex">Studiu de caz <span class="arrow">→</span></a>
+            </div>
+          </li>
+
+          <li class="exp-item border-b border-ink/15 py-10 lg:py-14 grid grid-cols-12 gap-6 items-baseline group">
+            <div class="col-span-2 lg:col-span-1">
+              <span class="num-badge oldstyle">02</span>
+            </div>
+            <div class="col-span-10 lg:col-span-8">
+              <span class="eyebrow text-stone">— Drept Corporate · Grupul Electrica</span>
+              <h3 class="font-display text-2xl lg:text-4xl text-ink mt-3 mb-4 leading-tight">Reorganizare sector energetic</h3>
+              <p class="font-display text-lg text-graphite/85 leading-relaxed max-w-2xl">
+                Asistență juridică într-unul dintre cele mai complexe procese de reorganizare din sectorul energetic românesc — cu toate ramificațiile contractuale și de relații interinstituționale.
+              </p>
+            </div>
+            <div class="col-span-12 lg:col-span-3 lg:text-right">
+              <a href="#" class="link-arrow exp-link inline-flex">Studiu de caz <span class="arrow">→</span></a>
+            </div>
+          </li>
+
+          <li class="exp-item border-b border-ink/15 py-10 lg:py-14 grid grid-cols-12 gap-6 items-baseline group">
+            <div class="col-span-2 lg:col-span-1">
+              <span class="num-badge oldstyle">03</span>
+            </div>
+            <div class="col-span-10 lg:col-span-8">
+              <span class="eyebrow text-stone">— Drept Comercial · Structuri europene</span>
+              <h3 class="font-display text-2xl lg:text-4xl text-ink mt-3 mb-4 leading-tight">Consultanță strategică transfrontalieră</h3>
+              <p class="font-display text-lg text-graphite/85 leading-relaxed max-w-2xl">
+                Gestionarea unui proiect cu componentă transfrontalieră — contracte internaționale și relații cu investitori din mai multe jurisdicții, pentru o companie cu interese europene.
+              </p>
+            </div>
+            <div class="col-span-12 lg:col-span-3 lg:text-right">
+              <a href="#" class="link-arrow exp-link inline-flex">Studiu de caz <span class="arrow">→</span></a>
+            </div>
+          </li>
+
+        </ol>
+
+        <p class="font-display italic text-stone text-base mt-10 max-w-2xl">
+          Toate exemplele sunt prezentate într-o formă anonimizată, fără a dezvălui identitatea clienților sau informații confidențiale.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CLIENTS STRIP — discreet mentions
+         ============================================================ -->
+    <section class="bg-paper-deep border-y border-ink/5 py-16 lg:py-20">
+      <div class="max-w-8xl mx-auto px-6 lg:px-12">
+        <div class="grid grid-cols-12 gap-6 items-center">
+          <div class="col-span-12 lg:col-span-3">
+            <span class="eyebrow">— Clienți selectați</span>
+            <p class="font-display italic text-graphite/80 text-base mt-4 max-w-xs leading-relaxed">
+              Companiile și instituțiile alături de care am lucrat ne-au ales pentru experiență, consecvență și rezultate.
+            </p>
+          </div>
+          <ul class="col-span-12 lg:col-span-9 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-8 gap-y-4 font-display text-base lg:text-lg text-graphite/80">
+            <li>Electrica Serv S.A.</li>
+            <li>Electrica Distribuție Transilvania</li>
+            <li>Electrica Distribuție Muntenia Nord</li>
+            <li>Societatea Română de Televiziune</li>
+            <li>Gas Power Trading</li>
+            <li>C-Gaz Energie Distribution</li>
+            <li>Federația Națională a Sindicatelor din Finanțe</li>
+            <li>Sindicatul Național Vamal</li>
+            <li>Eximprod Grup S.R.L.</li>
+            <li>GM Capital S.R.L. (Bulgaria)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TEAM — 2 lead profiles
+         ============================================================ -->
+    <section id="team" class="relative py-24 lg:py-40">
+      <div class="max-w-8xl mx-auto px-6 lg:px-12">
+
+        <header class="grid grid-cols-12 gap-6 mb-16 lg:mb-24">
+          <div class="col-span-12 lg:col-span-7">
+            <span class="eyebrow">— Echipa</span>
+            <h2 class="font-display text-4xl lg:text-6xl leading-[1.05] tracking-tight-1 text-ink mt-6">
+              O practică juridică nu este definită doar de experiență — ci de <em class="italic text-gold">oamenii care o duc mai departe.</em>
+            </h2>
+          </div>
+          <div class="col-span-12 lg:col-span-4 lg:col-start-9 self-end">
+            <p class="font-display italic text-lg text-graphite/80 leading-relaxed">
+              Echipa noastră continuă o direcție profesională construită în timp — rigoarea, discreția și judecata echilibrată sunt standarde, nu opțiuni.
+            </p>
+          </div>
+        </header>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
+
+          <article class="grid grid-cols-12 gap-6">
+            <figure class="portrait-frame col-span-5 aspect-[4/5]">
+              <img src="https://placehold.co/640x800/E8DFC9/14213D?text=Ionut+Todan" alt="Ionuț Todan (portret placeholder)">
+            </figure>
+            <div class="col-span-7">
+              <span class="eyebrow text-stone">— Membru Fondator</span>
+              <h3 class="font-display text-3xl lg:text-5xl text-ink leading-[0.95] mt-4">
+                Ionuț<br><em class="italic text-gold">Todan</em>
+              </h3>
+              <div class="mt-6 mb-6"><hr class="rule-gold"></div>
+              <p class="font-display italic text-base text-stone leading-relaxed mb-4">
+                Drept comercial · Litigii · Consultanță strategică
+              </p>
+              <p class="font-display text-base text-graphite/85 leading-relaxed">
+                Absolvent al Facultății de Drept „Al. I. Cuza" din Iași (<span class="oldstyle">1995</span>), membru al Baroului București din <span class="oldstyle">1996</span>, avocat definitiv din <span class="oldstyle">1998</span>. A pus bazele propriului cabinet în <span class="oldstyle">1998,</span> construind o practică definită de rigoare și discernământ.
+              </p>
+            </div>
+          </article>
+
+          <article class="grid grid-cols-12 gap-6">
+            <figure class="portrait-frame col-span-5 aspect-[4/5]">
+              <img src="https://placehold.co/640x800/E8DFC9/14213D?text=Madalina+Andrei" alt="Mădălina Andrei (portret placeholder)">
+            </figure>
+            <div class="col-span-7">
+              <span class="eyebrow text-stone">— Avocat Senior</span>
+              <h3 class="font-display text-3xl lg:text-5xl text-ink leading-[0.95] mt-4">
+                Mădălina<br><em class="italic text-gold">Andrei</em>
+              </h3>
+              <div class="mt-6 mb-6"><hr class="rule-gold"></div>
+              <p class="font-display italic text-base text-stone leading-relaxed mb-4">
+                Drept comercial · Consultanță · Contracte
+              </p>
+              <p class="font-display text-base text-graphite/85 leading-relaxed">
+                Membră a cabinetului din <span class="oldstyle">1999,</span> face parte din echipa juridică încă de la început. Absolventă a Facultății de Drept din cadrul Universității București (<span class="oldstyle">1999</span>). Are un rol central în menținerea standardului profesional și a consistenței actului juridic.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="text-center mt-20">
+          <p class="font-display italic text-lg text-stone mb-8 max-w-xl mx-auto">
+            Practica este susținută de o echipă de avocați care contribuie, fiecare în aria sa, la menținerea aceluiași standard profesional.
+          </p>
+          <a href="#" class="btn btn-ghost-dark">Întreaga echipă <span class="text-gold">↗</span></a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         VALUES — 4 column editorial
+         ============================================================ -->
+    <section class="relative bg-paper-deep border-y border-ink/5 py-24 lg:py-32">
+      <div class="max-w-8xl mx-auto px-6 lg:px-12">
+
+        <header class="text-center mb-16 lg:mb-20">
+          <span class="eyebrow">— Valorile noastre</span>
+          <h2 class="font-display text-3xl lg:text-5xl tracking-tight-1 text-ink mt-6 max-w-2xl mx-auto leading-tight">
+            Au trecut generații, însă <em class="italic text-gold">principiile au rămas.</em>
+          </h2>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-10 gap-y-12">
+          <article>
+            <div class="rule-gold mb-6"></div>
+            <h3 class="font-display text-2xl lg:text-3xl text-ink mb-4 leading-tight">Integritate</h3>
+            <p class="font-display text-base text-graphite/80 leading-relaxed">
+              Fiecare decizie profesională respectă cele mai înalte standarde etice. Fără excepții.
+            </p>
+          </article>
+          <article>
+            <div class="rule-gold mb-6"></div>
+            <h3 class="font-display text-2xl lg:text-3xl text-ink mb-4 leading-tight">Profesionalism</h3>
+            <p class="font-display text-base text-graphite/80 leading-relaxed">
+              Întotdeauna începem cu o analiză riguroasă, pentru a oferi soluții gândite pentru contextul real al fiecărui proiect.
+            </p>
+          </article>
+          <article>
+            <div class="rule-gold mb-6"></div>
+            <h3 class="font-display text-2xl lg:text-3xl text-ink mb-4 leading-tight">Devotament</h3>
+            <p class="font-display text-base text-graphite/80 leading-relaxed">
+              Ne implicăm cu adevărat. Fiecare cauză primește atenția pe care o merită.
+            </p>
+          </article>
+          <article>
+            <div class="rule-gold mb-6"></div>
+            <h3 class="font-display text-2xl lg:text-3xl text-ink mb-4 leading-tight">Încredere</h3>
+            <p class="font-display text-base text-graphite/80 leading-relaxed">
+              Relațiile noastre profesionale sunt construite pe transparență și pe rezultate demonstrate în timp.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT CTA — full bleed dark
+         ============================================================ -->
+    <section id="contact" class="grain-section relative bg-ink-deep text-paper py-24 lg:py-40 overflow-hidden">
+
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] rounded-full opacity-30" style="background: radial-gradient(circle, rgba(168,138,77,0.22) 0%, transparent 60%);"></div>
+
+      <div class="relative max-w-5xl mx-auto px-6 lg:px-12 text-center">
+        <div class="ornament mx-auto inline-flex"><span class="eyebrow normal-case font-display italic text-gold-light">— Contact —</span></div>
+
+        <h2 class="font-display text-4xl lg:text-6xl tracking-tight-1 text-paper mt-8 leading-[1.05]">
+          Ai nevoie de <em class="italic text-gold-light">asistență juridică?</em>
+        </h2>
+
+        <p class="font-display text-xl lg:text-2xl text-paper/75 mt-8 leading-relaxed max-w-2xl mx-auto">
+          Pentru informații sau pentru a programa o consultație, ne poți contacta folosind datele de mai jos.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mt-16 lg:mt-20 max-w-3xl mx-auto">
+          <div>
+            <div class="eyebrow text-gold-light mb-3">— Telefon</div>
+            <a class="channel-value font-display text-xl lg:text-2xl text-paper" href="tel:+40722389299">+40 722 389 299</a>
+          </div>
+          <div>
+            <div class="eyebrow text-gold-light mb-3">— Email</div>
+            <a class="channel-value font-display text-xl lg:text-2xl text-paper" href="mailto:office@todan-sca.ro">office@todan-sca.ro</a>
+          </div>
+          <div>
+            <div class="eyebrow text-gold-light mb-3">— Birou</div>
+            <a class="channel-value font-display text-xl lg:text-2xl text-paper" href="https://www.google.com/maps/search/?api=1&query=Str.+Alexandru+Constantinescu+N6+Bucuresti" target="_blank" rel="noopener">București, S. 1</a>
+          </div>
+        </div>
+
+        <div class="mt-16">
+          <a href="#" class="btn btn-filled-gold">Programează o discuție <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="relative z-10 bg-ink-deep border-t border-paper/10 text-paper/65 pt-20 pb-10">
+    <div class="max-w-8xl mx-auto px-6 lg:px-12">
+
+      <div class="grid grid-cols-12 gap-y-12 lg:gap-x-12 mb-16">
+
+        <div class="col-span-12 lg:col-span-4">
+          <a href="#top" class="flex items-center gap-4 mb-6">
+            <svg class="w-7 h-8 text-gold-light" viewBox="0 0 28 32" fill="none">
+              <path d="M14 1 L14 31 M14 4 C10 6 8 9 8 12 C8 15 11 16 14 16 C17 16 20 15 20 12 C20 9 18 6 14 4 Z M14 14 L14 24 M8 22 L20 22" stroke="currentColor" stroke-width="1.2"/>
+              <circle cx="14" cy="20" r="2.5" fill="currentColor"/>
+            </svg>
+            <div class="font-display text-xl text-paper">Todan <span class="text-gold-light">&amp;</span> Asociații</div>
+          </a>
+          <p class="font-display italic text-paper/60 text-base leading-relaxed max-w-sm">
+            Societate Civilă de Avocați. O practică juridică începută în perioada interbelică, continuată astăzi.
+          </p>
+          <div class="mt-8 flex items-center gap-3 text-[10px] tracking-widest-3 text-paper/40">
+            <span class="block w-12 h-px bg-gold/60"></span>
+            <span>Counsel since MCMXXX</span>
+          </div>
+        </div>
+
+        <div class="col-span-6 lg:col-span-2">
+          <h4 class="eyebrow text-gold-light mb-6">— Practică</h4>
+          <ul class="font-display text-base space-y-3">
+            <li><a href="#" class="hover:text-gold-light transition-colors duration-300">Drept Civil</a></li>
+            <li><a href="#" class="hover:text-gold-light transition-colors duration-300">Drept Comercial</a></li>
+            <li><a href="#" class="hover:text-gold-light transition-colors duration-300">Drept Corporate</a></li>
+            <li><a href="#" class="hover:text-gold-light transition-colors duration-300">Drept Penal</a></li>
+          </ul>
+        </div>
+
+        <div class="col-span-6 lg:col-span-2">
+          <h4 class="eyebrow text-gold-light mb-6">— Firmă</h4>
+          <ul class="font-display text-base space-y-3">
+            <li><a href="#heritage" class="hover:text-gold-light transition-colors duration-300">Heritage</a></li>
+            <li><a href="#team" class="hover:text-gold-light transition-colors duration-300">Echipa</a></li>
+            <li><a href="#experience" class="hover:text-gold-light transition-colors duration-300">Experiență</a></li>
+            <li><a href="#contact" class="hover:text-gold-light transition-colors duration-300">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-span-12 lg:col-span-4">
+          <h4 class="eyebrow text-gold-light mb-6">— Contact</h4>
+          <address class="font-display not-italic text-base space-y-3">
+            <p class="text-paper/70 leading-relaxed">Str. Alexandru Constantinescu, N6<br>Etaj 5, Sector 1<br>București, România</p>
+            <p><a href="tel:+40722389299" class="hover:text-gold-light transition-colors duration-300">+40 722 389 299</a></p>
+            <p><a href="mailto:office@todan-sca.ro" class="hover:text-gold-light transition-colors duration-300">office@todan-sca.ro</a></p>
+            <p class="text-paper/50 text-sm italic">Luni–Vineri · 09:00 – 18:00</p>
+          </address>
+        </div>
+      </div>
+
+      <hr class="border-paper/10 mb-8">
+
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6 text-[11px] tracking-widest-2 uppercase text-paper/40">
+        <p>© 2026 Todan &amp; Asociații. Toate drepturile rezervate.</p>
+        <div class="flex items-center gap-5">
+          <a href="#" aria-label="LinkedIn" class="hover:text-gold-light transition-colors duration-300">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zM8.5 18H6V10h2.5v8zM7.2 8.7c-.8 0-1.4-.6-1.4-1.4S6.4 5.9 7.2 5.9s1.4.6 1.4 1.4-.6 1.4-1.4 1.4zM18 18h-2.5v-4c0-1-.3-1.6-1.2-1.6-.7 0-1.1.5-1.3 1-.1.2-.1.5-.1.7V18H10.4s.03-7.3 0-8h2.5v1.1c.3-.5 1-1.3 2.4-1.3 1.7 0 3 1.1 3 3.5V18z"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook" class="hover:text-gold-light transition-colors duration-300">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.4-3H13.5V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.2H8v3h2.5V21h3z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram" class="hover:text-gold-light transition-colors duration-300">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       3D HERO GALLERY — vanilla three.js port of the R3F component
+       Source spec: 3d-gallery-photography.tsx (translated 1:1 to vanilla)
+       No bundler, no React. Loaded via importmap above.
+       ============================================================ -->
+  <script type="module">
+    import * as THREE from 'three';
+
+    /* GLSL — preluat din componenta originală + adăugat tint sepia subtil */
+    const VERTEX_SHADER = `
+      uniform float scrollForce;
+      uniform float time;
+      uniform float isHovered;
+      varying vec2 vUv;
+      varying vec3 vNormal;
+
+      void main() {
+        vUv = uv;
+        vNormal = normal;
+        vec3 pos = position;
+
+        float curveIntensity = scrollForce * 0.3;
+        float distanceFromCenter = length(pos.xy);
+        float curve = distanceFromCenter * distanceFromCenter * curveIntensity;
+
+        float ripple1 = sin(pos.x * 2.0 + scrollForce * 3.0) * 0.02;
+        float ripple2 = sin(pos.y * 2.5 + scrollForce * 2.0) * 0.015;
+        float clothEffect = (ripple1 + ripple2) * abs(curveIntensity) * 2.0;
+
+        pos.z -= (curve + clothEffect);
+        gl_Position = projectionMatrix * modelViewMatrix * vec4(pos, 1.0);
+      }
+    `;
+
+    const FRAGMENT_SHADER = `
+      uniform sampler2D map;
+      uniform float opacity;
+      uniform float blurAmount;
+      uniform float scrollForce;
+      uniform float sepiaIntensity;
+      varying vec2 vUv;
+      varying vec3 vNormal;
+
+      void main() {
+        vec4 color = texture2D(map, vUv);
+
+        if (blurAmount > 0.0) {
+          vec2 texelSize = 1.0 / vec2(textureSize(map, 0));
+          vec4 blurred = vec4(0.0);
+          float total = 0.0;
+          for (float x = -2.0; x <= 2.0; x += 1.0) {
+            for (float y = -2.0; y <= 2.0; y += 1.0) {
+              vec2 offset = vec2(x, y) * texelSize * blurAmount;
+              float weight = 1.0 / (1.0 + length(vec2(x, y)));
+              blurred += texture2D(map, vUv + offset) * weight;
+              total += weight;
+            }
+          }
+          color = blurred / total;
+        }
+
+        // subtle scroll-driven highlight
+        float curveHighlight = abs(scrollForce) * 0.05;
+        color.rgb += vec3(curveHighlight * 0.1);
+
+        // archival sepia tint — face fotografiile să se integreze cu paleta navy/gold
+        vec3 sepia = vec3(
+          dot(color.rgb, vec3(0.393, 0.769, 0.189)),
+          dot(color.rgb, vec3(0.349, 0.686, 0.168)),
+          dot(color.rgb, vec3(0.272, 0.534, 0.131))
+        );
+        color.rgb = mix(color.rgb, sepia, sepiaIntensity);
+
+        gl_FragColor = vec4(color.rgb, color.a * opacity);
+      }
+    `;
+
+    const MAX_H_OFFSET = 8;
+    const MAX_V_OFFSET = 8;
+
+    class InfiniteGallery {
+      constructor(container, options = {}) {
+        this.container = container;
+        this.opts = Object.assign({
+          speed: 1.0,
+          visibleCount: 12,
+          depthRange: 50,
+          autoplaySpeed: 0.3,
+          fadeIn:  { start: 0.05, end: 0.25 },
+          fadeOut: { start: 0.85, end: 0.95 },
+          blurIn:  { start: 0.00, end: 0.10 },
+          blurOut: { start: 0.90, end: 1.00 },
+          maxBlur: 6.0,
+          sepiaIntensity: 0.55,
+        }, options);
+        this.images = options.images || [];
+        this.scrollVelocity = 0;
+        this.autoPlay = true;
+        this.lastInteraction = performance.now();
+        this.materials = [];
+        this.meshes = [];
+        this.planeData = [];
+        this.textures = [];
+        this.init();
+      }
+
+      init() {
+        this.setupRenderer();
+        this.loadTextures(() => {
+          this.createPlanes();
+          this.animate();
+          // fade-in canvas after first frame
+          requestAnimationFrame(() => {
+            this.renderer.domElement.style.opacity = '1';
+          });
+        });
+        this.bindResize();
+      }
+
+      setupRenderer() {
+        this.renderer = new THREE.WebGLRenderer({
+          alpha: true, antialias: true, powerPreference: 'high-performance',
+        });
+        this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        const w = this.container.clientWidth || window.innerWidth;
+        const h = this.container.clientHeight || window.innerHeight;
+        this.renderer.setSize(w, h);
+
+        const dom = this.renderer.domElement;
+        dom.style.position = 'absolute';
+        dom.style.inset = '0';
+        dom.style.width = '100%';
+        dom.style.height = '100%';
+        dom.style.pointerEvents = 'none';
+        dom.style.opacity = '0';
+        dom.style.transition = 'opacity 800ms cubic-bezier(0.16,1,0.3,1)';
+        this.container.appendChild(dom);
+
+        this.scene = new THREE.Scene();
+        this.camera = new THREE.PerspectiveCamera(55, w / h, 0.1, 200);
+        this.camera.position.set(0, 0, 0);
+        this.clock = new THREE.Clock();
+      }
+
+      loadTextures(onComplete) {
+        if (this.images.length === 0) { onComplete(); return; }
+        const loader = new THREE.TextureLoader();
+        loader.crossOrigin = 'anonymous';
+        let loaded = 0;
+        const settle = () => { if (++loaded === this.images.length) onComplete(); };
+
+        this.images.forEach((img, i) => {
+          const src = typeof img === 'string' ? img : img.src;
+          loader.load(src, (tex) => {
+            tex.colorSpace = THREE.SRGBColorSpace;
+            tex.minFilter = THREE.LinearFilter;
+            tex.magFilter = THREE.LinearFilter;
+            this.textures[i] = tex;
+            settle();
+          }, undefined, () => settle());
+        });
+      }
+
+      makeMaterial() {
+        return new THREE.ShaderMaterial({
+          transparent: true,
+          uniforms: {
+            map:            { value: null },
+            opacity:        { value: 1.0 },
+            blurAmount:     { value: 0.0 },
+            scrollForce:    { value: 0.0 },
+            time:           { value: 0.0 },
+            isHovered:      { value: 0.0 },
+            sepiaIntensity: { value: this.opts.sepiaIntensity },
+          },
+          vertexShader: VERTEX_SHADER,
+          fragmentShader: FRAGMENT_SHADER,
+        });
+      }
+
+      computeSpatialPositions(N) {
+        const out = [];
+        for (let i = 0; i < N; i++) {
+          const hAng = (i * 2.618) % (Math.PI * 2);
+          const vAng = (i * 1.618 + Math.PI / 3) % (Math.PI * 2);
+          const hRad = (i % 3) * 1.2;
+          const vRad = ((i + 1) % 4) * 0.8;
+          const x = Math.sin(hAng) * hRad * MAX_H_OFFSET / 3;
+          const y = Math.cos(vAng) * vRad * MAX_V_OFFSET / 4;
+          out.push({ x, y });
+        }
+        return out;
+      }
+
+      createPlanes() {
+        const N = this.opts.visibleCount;
+        const range = this.opts.depthRange;
+        const total = this.images.length;
+        const positions = this.computeSpatialPositions(N);
+
+        for (let i = 0; i < N; i++) {
+          const material = this.makeMaterial();
+          const geometry = new THREE.PlaneGeometry(1, 1, 24, 24);
+          const mesh = new THREE.Mesh(geometry, material);
+
+          const imgIndex = total > 0 ? i % total : 0;
+          const tex = this.textures[imgIndex];
+          if (tex) {
+            material.uniforms.map.value = tex;
+            const aspect = tex.image ? tex.image.width / tex.image.height : 1;
+            if (aspect > 1) mesh.scale.set(2 * aspect, 2, 1);
+            else            mesh.scale.set(2, 2 / aspect, 1);
+          } else {
+            mesh.scale.set(2, 2, 1);
+          }
+
+          const z = (range / N) * i;
+          this.planeData.push({ index: i, z, imageIndex: imgIndex, x: positions[i].x, y: positions[i].y });
+          mesh.position.set(positions[i].x, positions[i].y, z - range / 2);
+
+          this.scene.add(mesh);
+          this.materials.push(material);
+          this.meshes.push(mesh);
+        }
+      }
+
+      computeFade(p) {
+        const { fadeIn, fadeOut } = this.opts;
+        if (p < fadeIn.start) return 0;
+        if (p <= fadeIn.end)  return (p - fadeIn.start) / (fadeIn.end - fadeIn.start);
+        if (p < fadeOut.start) return 1;
+        if (p <= fadeOut.end)  return 1 - (p - fadeOut.start) / (fadeOut.end - fadeOut.start);
+        return 0;
+      }
+
+      computeBlur(p) {
+        const { blurIn, blurOut, maxBlur } = this.opts;
+        if (p < blurIn.start) return maxBlur;
+        if (p <= blurIn.end)  return maxBlur * (1 - (p - blurIn.start) / (blurIn.end - blurIn.start));
+        if (p < blurOut.start) return 0;
+        if (p <= blurOut.end)  return maxBlur * ((p - blurOut.start) / (blurOut.end - blurOut.start));
+        return maxBlur;
+      }
+
+      swapTexture(planeIdx, imgIdx) {
+        const tex = this.textures[imgIdx];
+        if (!tex) return;
+        this.materials[planeIdx].uniforms.map.value = tex;
+        if (tex.image) {
+          const aspect = tex.image.width / tex.image.height;
+          if (aspect > 1) this.meshes[planeIdx].scale.set(2 * aspect, 2, 1);
+          else            this.meshes[planeIdx].scale.set(2, 2 / aspect, 1);
+        }
+      }
+
+      animate() {
+        const tick = () => {
+          const delta = this.clock.getDelta();
+          const time = this.clock.elapsedTime;
+
+          if (this.autoPlay) this.scrollVelocity += this.opts.autoplaySpeed * delta;
+          this.scrollVelocity *= 0.95;
+
+          for (const m of this.materials) {
+            m.uniforms.time.value = time;
+            m.uniforms.scrollForce.value = this.scrollVelocity;
+          }
+
+          const range = this.opts.depthRange;
+          const half = range / 2;
+          const total = this.images.length;
+          const N = this.opts.visibleCount;
+          const imgAdvance = total > 0 ? (N % total || total) : 0;
+
+          for (let i = 0; i < this.planeData.length; i++) {
+            const p = this.planeData[i];
+            let newZ = p.z + this.scrollVelocity * delta * 10;
+            let wrapsF = 0, wrapsB = 0;
+
+            if (newZ >= range) { wrapsF = Math.floor(newZ / range); newZ -= range * wrapsF; }
+            else if (newZ < 0) { wrapsB = Math.ceil(-newZ / range); newZ += range * wrapsB; }
+
+            if (wrapsF > 0 && total > 0 && imgAdvance > 0) {
+              p.imageIndex = (p.imageIndex + wrapsF * imgAdvance) % total;
+              this.swapTexture(i, p.imageIndex);
+            }
+            if (wrapsB > 0 && total > 0 && imgAdvance > 0) {
+              const step = p.imageIndex - wrapsB * imgAdvance;
+              p.imageIndex = ((step % total) + total) % total;
+              this.swapTexture(i, p.imageIndex);
+            }
+
+            p.z = ((newZ % range) + range) % range;
+            const norm = p.z / range;
+
+            const opacity = Math.max(0, Math.min(1, this.computeFade(norm)));
+            const blur    = Math.max(0, Math.min(this.opts.maxBlur, this.computeBlur(norm)));
+
+            this.materials[i].uniforms.opacity.value = opacity;
+            this.materials[i].uniforms.blurAmount.value = blur;
+            this.meshes[i].position.z = p.z - half;
+          }
+
+          this.renderer.render(this.scene, this.camera);
+          this.rafId = requestAnimationFrame(tick);
+        };
+        this.clock.start();
+        tick();
+      }
+
+      bindResize() {
+        let resizeT;
+        window.addEventListener('resize', () => {
+          clearTimeout(resizeT);
+          resizeT = setTimeout(() => {
+            const w = this.container.clientWidth;
+            const h = this.container.clientHeight;
+            this.renderer.setSize(w, h);
+            this.camera.aspect = w / h;
+            this.camera.updateProjectionMatrix();
+          }, 200);
+        });
+      }
+    }
+
+    /* Imagini placeholder — set Unsplash garantat că funcționează (vom înlocui
+       cu fotografii arhivă reale: Bucuresci interbelic, documente, atmosferă birou) */
+    const HERO_IMAGES = [
+      { src: 'https://images.unsplash.com/photo-1741332966416-414d8a5b8887?w=900&auto=format&fit=crop&q=70' },
+      { src: 'https://images.unsplash.com/photo-1754769440490-2eb64d715775?w=900&auto=format&fit=crop&q=70' },
+      { src: 'https://images.unsplash.com/photo-1758640920659-0bb864175983?w=900&auto=format&fit=crop&q=70' },
+      { src: 'https://plus.unsplash.com/premium_photo-1758367454070-731d3cc11774?w=900&auto=format&fit=crop&q=70' },
+      { src: 'https://images.unsplash.com/photo-1746023841657-e5cd7cc90d2c?w=900&auto=format&fit=crop&q=70' },
+      { src: 'https://images.unsplash.com/photo-1741715661559-6149723ea89a?w=900&auto=format&fit=crop&q=70' },
+      { src: 'https://images.unsplash.com/photo-1725878746053-407492aa4034?w=900&auto=format&fit=crop&q=70' },
+      { src: 'https://images.unsplash.com/photo-1752588975168-d2d7965a6d64?w=900&auto=format&fit=crop&q=70' },
+    ];
+
+    const heroGallery = document.getElementById('hero-gallery');
+    if (heroGallery) {
+      // Respect prefers-reduced-motion
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      new InfiniteGallery(heroGallery, {
+        images: HERO_IMAGES,
+        visibleCount: 12,
+        speed: 1.2,
+        autoplaySpeed: reduced ? 0 : 0.25,
+        sepiaIntensity: 0.55,
+      });
+    }
+  </script>
+
+  <!-- ============================================================
+       INLINE JS — slider, mobile menu, sticky header
+       ============================================================ -->
+  <script>
+    (() => {
+      'use strict';
+
+      const ROMAN = ['I', 'II', 'III', 'IV'];
+
+      // Sticky header
+      const header = document.querySelector('.site-header');
+      const onScroll = () => {
+        if (window.scrollY > 32) header.classList.add('is-scrolled');
+        else header.classList.remove('is-scrolled');
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      // Mobile menu
+      const menu = document.getElementById('mobile-menu');
+      const toggle = document.getElementById('nav-toggle');
+      const closeBtn = document.getElementById('nav-close');
+      const open = () => { menu.classList.add('is-open'); toggle.setAttribute('aria-expanded','true'); document.body.style.overflow='hidden'; };
+      const close = () => { menu.classList.remove('is-open'); toggle.setAttribute('aria-expanded','false'); document.body.style.overflow=''; };
+      toggle?.addEventListener('click', open);
+      closeBtn?.addEventListener('click', close);
+      menu?.querySelectorAll('a').forEach(a => a.addEventListener('click', close));
+
+      // Hero slider
+      const slider = document.querySelector('[data-hero]');
+      if (slider) {
+        const slides = slider.querySelectorAll('.hero-slide');
+        const dotsWrap = slider.querySelector('#hero-dots');
+        const counter = slider.querySelector('#hero-counter');
+        const total = slides.length;
+        let current = 0;
+        let timer = null;
+        const INTERVAL = 7200;
+
+        const dots = [];
+        slides.forEach((_, i) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'dot-rule';
+          b.setAttribute('aria-label', `Slide ${i+1}`);
+          b.addEventListener('click', () => goTo(i, true));
+          dotsWrap.appendChild(b);
+          dots.push(b);
+        });
+
+        const goTo = (i, manual = false) => {
+          current = (i + total) % total;
+          slides.forEach((s, idx) => s.classList.toggle('is-active', idx === current));
+          dots.forEach((d, idx) => d.classList.toggle('is-active', idx === current));
+          if (counter) counter.textContent = `${ROMAN[current]} / ${ROMAN[total-1]}`;
+          if (manual) restart();
+        };
+        const next = () => goTo(current + 1);
+        const start = () => { timer = setInterval(next, INTERVAL); };
+        const stop  = () => { if (timer) { clearInterval(timer); timer = null; } };
+        const restart = () => { stop(); start(); };
+
+        slider.addEventListener('mouseenter', stop);
+        slider.addEventListener('mouseleave', start);
+        document.addEventListener('visibilitychange', () => document.hidden ? stop() : start());
+
+        goTo(0);
+        start();
+      }
+
+      // Smooth scroll for in-page anchors
+      document.querySelectorAll('a[href^="#"]').forEach(a => {
+        a.addEventListener('click', (e) => {
+          const t = a.getAttribute('href');
+          if (t.length > 1) {
+            const el = document.querySelector(t);
+            if (el) {
+              e.preventDefault();
+              const top = el.getBoundingClientRect().top + window.scrollY - 100;
+              window.scrollTo({ top, behavior: 'smooth' });
+            }
+          }
+        });
+      });
+    })();
+  </script>
+
+</body>
+</html>

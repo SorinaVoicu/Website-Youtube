@@ -1,0 +1,13 @@
+{
+  "name": "todan-sca-website",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "node serve.mjs",
+    "screenshot": "node screenshot.mjs"
+  },
+  "dependencies": {
+    "puppeteer": "^23.5.0"
+  }
+}
