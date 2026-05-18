@@ -91,7 +91,9 @@
       font-feature-settings: "kern" 1, "liga" 1;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
-      overflow-x: hidden;
+      /* `clip` (nu `hidden`) — clipping fără a crea scroll context,
+         altfel rupe position:sticky pe descendenți */
+      overflow-x: clip;
     }
 
     /* Grain noise overlay — applied to body via ::before */
@@ -1039,47 +1041,87 @@
     </section>
 
     <!-- ============================================================
-         VALUES — 4 column editorial
+         VALUES — sticky left column + image + 2x2 ornament grid
          ============================================================ -->
-    <section class="relative bg-paper-deep border-y border-ink/5 py-24 lg:py-32">
-      <div class="max-w-8xl mx-auto px-6 lg:px-12">
+    <section class="grain-section relative bg-ink-deep text-paper py-24 lg:py-32">
 
-        <header class="text-center mb-16 lg:mb-20">
-          <span class="eyebrow">— Valorile noastre</span>
-          <h2 class="font-display text-3xl lg:text-5xl tracking-tight-1 text-ink mt-6 max-w-2xl mx-auto leading-tight">
-            Au trecut generații, însă <em class="italic text-gold">principiile au rămas.</em>
-          </h2>
-        </header>
+      <!-- Halo decoration clipped in its own container (NU folosim overflow-hidden pe section
+           pentru că ar rupe position:sticky pe coloana stângă) -->
+      <div class="absolute inset-0 overflow-hidden pointer-events-none">
+        <div class="absolute -bottom-40 -left-40 w-[600px] h-[600px] rounded-full opacity-30" style="background: radial-gradient(circle, rgba(168,138,77,0.18) 0%, transparent 60%);"></div>
+      </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-10 gap-y-12">
-          <article>
-            <div class="rule-gold mb-6"></div>
-            <h3 class="font-display text-2xl lg:text-3xl text-ink mb-4 leading-tight">Integritate</h3>
-            <p class="font-display text-base text-graphite/80 leading-relaxed">
-              Fiecare decizie profesională respectă cele mai înalte standarde etice. Fără excepții.
-            </p>
-          </article>
-          <article>
-            <div class="rule-gold mb-6"></div>
-            <h3 class="font-display text-2xl lg:text-3xl text-ink mb-4 leading-tight">Profesionalism</h3>
-            <p class="font-display text-base text-graphite/80 leading-relaxed">
-              Întotdeauna începem cu o analiză riguroasă, pentru a oferi soluții gândite pentru contextul real al fiecărui proiect.
-            </p>
-          </article>
-          <article>
-            <div class="rule-gold mb-6"></div>
-            <h3 class="font-display text-2xl lg:text-3xl text-ink mb-4 leading-tight">Devotament</h3>
-            <p class="font-display text-base text-graphite/80 leading-relaxed">
-              Ne implicăm cu adevărat. Fiecare cauză primește atenția pe care o merită.
-            </p>
-          </article>
-          <article>
-            <div class="rule-gold mb-6"></div>
-            <h3 class="font-display text-2xl lg:text-3xl text-ink mb-4 leading-tight">Încredere</h3>
-            <p class="font-display text-base text-graphite/80 leading-relaxed">
-              Relațiile noastre profesionale sunt construite pe transparență și pe rezultate demonstrate în timp.
-            </p>
-          </article>
+      <div class="relative max-w-8xl mx-auto px-6 lg:px-12">
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-y-16 lg:gap-x-20">
+
+          <!-- LEFT: sticky -->
+          <div class="lg:sticky lg:top-32 lg:self-start">
+            <span class="eyebrow">Valorile noastre</span>
+            <h2 class="font-display text-4xl lg:text-5xl xl:text-6xl text-paper leading-[1.08] tracking-tight-1 mt-6 max-w-lg">
+              Au trecut generații, însă principiile au rămas.
+            </h2>
+            <div class="mt-10">
+              <a href="#heritage" class="btn btn-filled-gold">Află mai mult <span>↗</span></a>
+            </div>
+          </div>
+
+          <!-- RIGHT: image + 2x2 values grid -->
+          <div>
+            <figure class="relative aspect-[4/3] mb-14 lg:mb-16 overflow-hidden">
+              <img src="https://placehold.co/1200x900/14213D/A88A4D?text=Atmosfer%C4%83+arhiv%C4%83" alt="Placeholder — atmosferă arhivă/birou" class="w-full h-full object-cover">
+              <div class="absolute inset-3 ring-1 ring-gold/20 pointer-events-none"></div>
+            </figure>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-12 gap-y-14">
+
+              <article>
+                <svg viewBox="0 0 28 36" class="w-7 h-9 text-gold mb-5" fill="none" aria-hidden="true">
+                  <path d="M14 1 L14 35 M14 4 C10 7 8 11 8 14 C8 17 11 18 14 18 C17 18 20 17 20 14 C20 11 18 7 14 4 Z M14 16 L14 27 M7 24 Q14 28 21 24" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                  <circle cx="14" cy="22" r="2.5" fill="currentColor"/>
+                </svg>
+                <h3 class="font-display text-2xl lg:text-3xl text-gold-light leading-tight mb-3">Integritate</h3>
+                <p class="font-display text-base text-paper/75 leading-relaxed">
+                  Fiecare decizie profesională respectă cele mai înalte standarde etice. Fără excepții.
+                </p>
+              </article>
+
+              <article>
+                <svg viewBox="0 0 28 36" class="w-7 h-9 text-gold mb-5" fill="none" aria-hidden="true">
+                  <path d="M14 1 L14 35 M14 4 C10 7 8 11 8 14 C8 17 11 18 14 18 C17 18 20 17 20 14 C20 11 18 7 14 4 Z M14 16 L14 27 M7 24 Q14 28 21 24" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                  <circle cx="14" cy="22" r="2.5" fill="currentColor"/>
+                </svg>
+                <h3 class="font-display text-2xl lg:text-3xl text-gold-light leading-tight mb-3">Profesionalism</h3>
+                <p class="font-display text-base text-paper/75 leading-relaxed">
+                  Întotdeauna începem cu o analiză riguroasă, pentru a oferi soluții gândite pentru contextul real al fiecărui proiect.
+                </p>
+              </article>
+
+              <article>
+                <svg viewBox="0 0 28 36" class="w-7 h-9 text-gold mb-5" fill="none" aria-hidden="true">
+                  <path d="M14 1 L14 35 M14 4 C10 7 8 11 8 14 C8 17 11 18 14 18 C17 18 20 17 20 14 C20 11 18 7 14 4 Z M14 16 L14 27 M7 24 Q14 28 21 24" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                  <circle cx="14" cy="22" r="2.5" fill="currentColor"/>
+                </svg>
+                <h3 class="font-display text-2xl lg:text-3xl text-gold-light leading-tight mb-3">Devotament</h3>
+                <p class="font-display text-base text-paper/75 leading-relaxed">
+                  Ne implicăm cu adevărat. Fiecare cauză primește atenția pe care o merită.
+                </p>
+              </article>
+
+              <article>
+                <svg viewBox="0 0 28 36" class="w-7 h-9 text-gold mb-5" fill="none" aria-hidden="true">
+                  <path d="M14 1 L14 35 M14 4 C10 7 8 11 8 14 C8 17 11 18 14 18 C17 18 20 17 20 14 C20 11 18 7 14 4 Z M14 16 L14 27 M7 24 Q14 28 21 24" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                  <circle cx="14" cy="22" r="2.5" fill="currentColor"/>
+                </svg>
+                <h3 class="font-display text-2xl lg:text-3xl text-gold-light leading-tight mb-3">Încredere</h3>
+                <p class="font-display text-base text-paper/75 leading-relaxed">
+                  Relațiile noastre profesionale sunt construite pe transparență și pe rezultate demonstrate în timp.
+                </p>
+              </article>
+
+            </div>
+          </div>
+
         </div>
       </div>
     </section>
