@@ -550,93 +550,27 @@
         <div class="absolute -bottom-32 -left-32 w-[480px] h-[480px] rounded-full" style="background: radial-gradient(circle, rgba(92,42,42,0.18) 0%, transparent 60%);"></div>
       </div>
 
-      <!-- Inner editorial spread -->
-      <div class="relative z-10 w-full max-w-8xl mx-auto px-6 lg:px-12 pt-40 pb-24 grid grid-cols-12 gap-6">
-
-        <!-- Side meta column (left) -->
-        <aside class="col-span-12 lg:col-span-2 flex flex-row lg:flex-col gap-6 lg:gap-12 items-start text-[10.5px] tracking-widest-3 uppercase text-paper/60 reveal" style="animation-delay:80ms">
-          <div>
-            <div class="text-gold-light mb-1">Anno</div>
-            <div class="font-display text-paper text-base tracking-widest-2 normal-case">MCMXXX</div>
-          </div>
-          <div>
-            <div class="text-gold-light mb-1">Index</div>
-            <div class="font-display text-paper text-base tracking-widest-2 normal-case tabular" id="hero-counter">I / IV</div>
-          </div>
-          <div class="hidden lg:block mt-auto">
-            <div class="text-gold-light mb-1">Editio</div>
-            <div class="font-display text-paper text-base tracking-widest-2 normal-case">Bucuresci · Romania</div>
-          </div>
-        </aside>
-
-        <!-- Slides -->
-        <div class="col-span-12 lg:col-span-10 relative min-h-[480px] lg:min-h-[560px]">
-
-          <article class="hero-slide is-active">
-            <div class="reveal" style="animation-delay:160ms">
-              <div class="ornament mb-8"><span class="font-display text-base italic text-gold-light">Heritage</span></div>
-              <h1 class="font-display tracking-display text-paper text-[clamp(2.75rem,7vw,8rem)] leading-[0.94] font-light">
-                Aproape un secol<br>
-                <span class="italic font-medium text-gold-light">de practică juridică.</span><br>
-                <span class="text-paper/85">Din generație în generație.</span>
-              </h1>
-              <p class="font-display italic text-paper/75 text-xl lg:text-2xl leading-relaxed max-w-2xl mt-10">
-                Ce a început în perioada interbelică prin avocatul Ion Todan continuă astăzi prin Todan &amp; Asociații — cu aceleași principii, într-un context nou.
-              </p>
-            </div>
-          </article>
-
-          <article class="hero-slide">
-            <div class="ornament mb-8"><span class="font-display text-base italic text-gold-light">Continuitate</span></div>
-            <h1 class="font-display tracking-display text-paper text-[clamp(2.75rem,7vw,8rem)] leading-[0.94] font-light">
-              Nu de ieri.<br>
-              <span class="italic font-medium text-gold-light">Nu de azi.</span><br>
-              <span class="text-paper/85">De aproape un secol.</span>
-            </h1>
-            <p class="font-display italic text-paper/75 text-xl lg:text-2xl leading-relaxed max-w-2xl mt-10">
-              O profesie transmisă între generații. O practică ancorată în valori care nu s-au schimbat.
-            </p>
-          </article>
-
-          <article class="hero-slide">
-            <div class="ornament mb-8"><span class="font-display text-base italic text-gold-light">Valori</span></div>
-            <h1 class="font-display tracking-display text-paper text-[clamp(2.75rem,7vw,8rem)] leading-[0.94] font-light">
-              Aceeași profesie.<br>
-              <span class="italic font-medium text-gold-light">Aceleași valori.</span><br>
-              <span class="text-paper/85">De aproape un secol.</span>
-            </h1>
-            <p class="font-display italic text-paper/75 text-xl lg:text-2xl leading-relaxed max-w-2xl mt-10">
-              Moștenirea unei familii de avocați, transpusă într-o practică juridică contemporană.
-            </p>
-          </article>
-
-          <article class="hero-slide">
-            <div class="ornament mb-8"><span class="font-display text-base italic text-gold-light">Tradiție</span></div>
-            <h1 class="font-display tracking-display text-paper text-[clamp(2.5rem,6vw,7rem)] leading-[1] font-light">
-              O tradiție juridică<br>
-              <span class="italic font-medium text-gold-light">începută în interbelic.</span><br>
-              <span class="text-paper/85">Continuată cu aceeași rigoare.</span>
-            </h1>
-            <p class="font-display italic text-paper/75 text-xl lg:text-2xl leading-relaxed max-w-2xl mt-10">
-              Valorile unei tradiții aproape centenare dau astăzi direcția societății Todan &amp; Asociații.
-            </p>
-          </article>
-
-          <!-- CTAs (shared, not per-slide) -->
-          <div class="absolute bottom-0 left-0 right-0 reveal flex flex-wrap items-center gap-4" style="animation-delay:400ms">
+      <!-- Inner — single static composition -->
+      <div class="relative z-10 w-full max-w-8xl mx-auto px-6 lg:px-12 pt-40 pb-32 lg:pb-40">
+        <div class="max-w-5xl reveal" style="animation-delay:160ms">
+          <h1 class="font-display tracking-display text-paper text-[clamp(2.25rem,5.4vw,6rem)] leading-[1.02] font-light">
+            Aproape <span class="text-gold-light">un secol</span> de<br>
+            practică juridică.<br>
+            <span class="text-gold-light">Din generație în generație.</span>
+          </h1>
+          <p class="font-display text-paper/80 text-lg lg:text-xl leading-relaxed max-w-2xl mt-10">
+            Ce a început în perioada interbelică prin avocatul Ion Todan continuă astăzi prin Todan &amp; Asociații — cu aceleași principii, într-un context nou.
+          </p>
+          <div class="mt-12">
             <a href="#contact" class="btn btn-filled-gold">Programează o discuție <span>↗</span></a>
-            <a href="#heritage" class="btn btn-ghost-light">Citește povestea</a>
           </div>
         </div>
       </div>
 
-      <!-- Bottom bar: dots + scroll hint -->
-      <div class="absolute left-0 right-0 bottom-6 lg:bottom-10 z-20 max-w-8xl mx-auto px-6 lg:px-12 flex items-center justify-between">
-        <div class="flex items-center gap-3" id="hero-dots" role="tablist" aria-label="Slide-uri"></div>
-        <div class="hidden lg:flex items-center gap-3 text-[10.5px] tracking-widest-3 uppercase text-paper/50">
-          <span class="block w-px h-8 bg-paper/30"></span>
-          <span>Scroll</span>
-        </div>
+      <!-- Bottom right: scroll hint (no slides, no dots) -->
+      <div class="absolute right-6 lg:right-12 bottom-6 lg:bottom-10 z-20 hidden lg:flex items-center gap-3 text-[10.5px] tracking-widest-3 uppercase text-paper/50">
+        <span class="block w-px h-8 bg-paper/30"></span>
+        <span>Scroll</span>
       </div>
     </section>
 
@@ -1646,47 +1580,7 @@
       closeBtn?.addEventListener('click', close);
       menu?.querySelectorAll('a').forEach(a => a.addEventListener('click', close));
 
-      // Hero slider
-      const slider = document.querySelector('[data-hero]');
-      if (slider) {
-        const slides = slider.querySelectorAll('.hero-slide');
-        const dotsWrap = slider.querySelector('#hero-dots');
-        const counter = slider.querySelector('#hero-counter');
-        const total = slides.length;
-        let current = 0;
-        let timer = null;
-        const INTERVAL = 7200;
-
-        const dots = [];
-        slides.forEach((_, i) => {
-          const b = document.createElement('button');
-          b.type = 'button';
-          b.className = 'dot-rule';
-          b.setAttribute('aria-label', `Slide ${i+1}`);
-          b.addEventListener('click', () => goTo(i, true));
-          dotsWrap.appendChild(b);
-          dots.push(b);
-        });
-
-        const goTo = (i, manual = false) => {
-          current = (i + total) % total;
-          slides.forEach((s, idx) => s.classList.toggle('is-active', idx === current));
-          dots.forEach((d, idx) => d.classList.toggle('is-active', idx === current));
-          if (counter) counter.textContent = `${ROMAN[current]} / ${ROMAN[total-1]}`;
-          if (manual) restart();
-        };
-        const next = () => goTo(current + 1);
-        const start = () => { timer = setInterval(next, INTERVAL); };
-        const stop  = () => { if (timer) { clearInterval(timer); timer = null; } };
-        const restart = () => { stop(); start(); };
-
-        slider.addEventListener('mouseenter', stop);
-        slider.addEventListener('mouseleave', start);
-        document.addEventListener('visibilitychange', () => document.hidden ? stop() : start());
-
-        goTo(0);
-        start();
-      }
+      // (Slider removed — hero is now a single static composition with 3D bg)
 
       // Smooth scroll for in-page anchors
       document.querySelectorAll('a[href^="#"]').forEach(a => {
